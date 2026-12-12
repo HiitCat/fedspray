@@ -1,0 +1,26 @@
+fedspray
+=========
+
+fedspray is a Go port and refactor of "adfsbrute", originally written in
+Python by Ricardo Ruiz (GitHub: ricardojoserf).
+
+  Original project: https://github.com/ricardojoserf/adfsbrute
+  Original author:  Ricardo Ruiz (ricardojoserf)
+
+This project preserves the original tool's functionality (ADFS URL discovery,
+ActiveSync fallback, password spraying with randomised timing, proxy and Tor IP
+rotation, resume/retest via a log file) while reorganising the code into a
+single-binary Go application.
+
+Attribution and licensing
+--------------------------
+The original repository did not ship an explicit open-source license. Absent a
+license, the original code is "all rights reserved" by its author. Before
+publishing fedspray publicly or under your own name, you should either:
+
+  * obtain permission from the original author, or confirm the license they
+    intend the work to be distributed under; and
+  * keep this NOTICE file intact so the lineage of the project is clear.
+
+Doing so is what keeps a port a legitimate derivative work rather than
+plagiarism.
